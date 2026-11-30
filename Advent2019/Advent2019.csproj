@@ -1,47 +1,15 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net9.0</TargetFramework>
-
+    <TargetFramework>net10.0</TargetFramework>
     <IsPackable>false</IsPackable>
     <ProjectGuid>186BB157-039B-455F-9955-F10DC0C1BE70</ProjectGuid>
     <StartupObject>Advent2019.Utilities.AdventConsoleRunner</StartupObject>
   </PropertyGroup>
 
   <ItemGroup>
-    <None Remove="TestData\day01.txt" />
-    <None Remove="TestData\day02.txt" />
-    <None Remove="TestData\day03.txt" />
-    <None Remove="TestData\day05.txt" />
-    <None Remove="TestData\day06.txt" />
-    <None Remove="TestData\day07.txt" />
-    <None Remove="TestData\day08.txt" />
-    <None Remove="TestData\day09.txt" />
-    <None Remove="TestData\day10.txt" />
-    <None Remove="TestData\day11.txt" />
-    <None Remove="TestData\day12.txt" />
-    <None Remove="TestData\day13.txt" />
-    <None Remove="TestData\day14.txt" />
-    <None Remove="TestData\Day15.txt" />
-    <None Remove="TestData\day16.txt" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <EmbeddedResource Include="TestData\day01.txt" />
-    <EmbeddedResource Include="TestData\day02.txt" />
-    <EmbeddedResource Include="TestData\day03.txt" />
-    <EmbeddedResource Include="TestData\day05.txt" />
-    <EmbeddedResource Include="TestData\day06.txt" />
-    <EmbeddedResource Include="TestData\day07.txt" />
-    <EmbeddedResource Include="TestData\day08.txt" />
-    <EmbeddedResource Include="TestData\day09.txt" />
-    <EmbeddedResource Include="TestData\day10.txt" />
-    <EmbeddedResource Include="TestData\day11.txt" />
-    <EmbeddedResource Include="TestData\day12.txt" />
-    <EmbeddedResource Include="TestData\day13.txt" />
-    <EmbeddedResource Include="TestData\day14.txt" />
-    <EmbeddedResource Include="TestData\day15.txt" />
-    <EmbeddedResource Include="TestData\day16.txt" />
+    <None Remove="TestData\*.txt" />
+    <EmbeddedResource Include="TestData\*.txt" />
   </ItemGroup>
 
   <ItemGroup>
