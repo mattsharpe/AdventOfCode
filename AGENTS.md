@@ -15,7 +15,7 @@ This repository contains C# solutions for multiple years of the Advent of Code c
 2. Build all projects: `dotnet build AdventOfCode.sln --configuration Release`.
 3. Run tests: `dotnet test AdventOfCode.sln --configuration Release --verbosity normal`.
 
-Tests depend on embedded resource files. When adding new test data, mark the file as an **Embedded Resource** in the project file.
+Tests depend on embedded resource files. Every `TestData\*.txt` file is embedded automatically via a wildcard in the project file, so new inputs only need to be dropped into `TestData/`.
 
 ## Contribution guidelines
 - Keep solution and test naming consistent (`DayXX.cs`, `DayXXTests.cs`).
